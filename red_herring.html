@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3301 // RED HERRING</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: #050507;
+      color: #f0f0f4;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 24px;
+      gap: 24px;
+      max-width: 600px;
+      width: 100%;
+    }
+    .img-box {
+      width: min(320px, 75vw);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 60, 80, 0.35);
+      background: radial-gradient(circle, rgba(255, 45, 70, 0.12), transparent 70%);
+      padding: 16px;
+    }
+    .img-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      filter: contrast(1.1) drop-shadow(0 0 18px rgba(255, 45, 70, 0.25));
+    }
+    .text {
+      font-size: clamp(20px, 4vw, 30px);
+      letter-spacing: 0.04em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+    .text span {
+      color: #ff3b52;
+      text-shadow: 0 0 16px rgba(255, 59, 82, 0.45);
+    }
+    .morse {
+      font-size: clamp(13px, 2.2vw, 17px);
+      letter-spacing: 0.14em;
+      color: #ff8c9a;
+      word-spacing: 0.2em;
+      padding: 10px 14px;
+      border: 1px dashed rgba(255, 59, 82, 0.35);
+      background: rgba(255, 59, 82, 0.05);
+    }
+    .sub {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      color: #6f7480;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="img-box">
+      <img src="komar.png" alt="Комар" />
+    </div>
+    <div class="text">Вы знаете, что такое <span>red herring</span>?</div>
+    <div class="morse">.- --.- / --.. -. .- . - . / -.-. - --- / - --- -.- .- .</div>
+    <div class="sub">PROTOCOL MOSQUITO // 3301</div>
+  </div>
+</body>
+</html>
